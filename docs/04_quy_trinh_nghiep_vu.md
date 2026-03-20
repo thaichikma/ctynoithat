@@ -885,27 +885,29 @@ BOM: SP01 - Bàn làm việc 1.4m
 │  🏭 [TÊN CÔNG TY] - Theo dõi sản phẩm       │
 ├─────────────────────────────────────────┤
 │                                         │
-│  MO: MO00125-SP01                       │
-│  Sản phẩm: Bàn làm việc 1.4m           │
+│  SO: SO00125 - Nội thất VP ABC T5      │
+│  Tổng: 5 sản phẩm                        │
 │  Dự án: Nội thất VP ABC - Tầng 5       │
 │  Khách hàng: Công ty ABC               │
 │                                         │
 │  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  │
-│  TRẠNG THÁI HIỆN TẠI: SƠN              │
+│  TIẾN ĐỘ: CÁC KHÂU ĐANG GỐI ĐẦU        │
 │  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  │
 │                                         │
-│  Tiến độ: ██████████████░░░░░░  70%     │
+│  Tiến độ tổng thể: 52% (TB các khâu)   │
 │                                         │
-│  ✅ Thiết kế    15/03 08:30  Hoàng      │
-│  ✅ Chuẩn bị    15/03 10:00  Kho        │
-│  ✅ Cắt         16/03 09:15  Minh  QC✅ │
-│  ✅ CNC         16/03 14:30  Tuấn  QC✅ │
-│  ✅ Lắp ráp     17/03 11:00  Hùng  QC✅ │
-│  🔄 Sơn         18/03 08:00  Dũng       │
-│  ⬜ Bọc nệm     ---                     │
-│  ⬜ QC          ---                      │
-│  ⬜ Đóng gói    ---                      │
-│  ⬜ Giao hàng   ---                      │
+│  ✅ 1. Thiết kế     5/5 SP 100%        │
+│  ✅ 2. Chuẩn bị     5/5 SP 100%        │
+│  ✅ 3. Cắt          5/5 SP 100%        │
+│  🔄 4. CNC          4/5 SP 80%         │
+│  🔄 5. Lắp ráp      3/5 SP 60%         │
+│  🔄 6. Sơn          2/5 SP 40%         │
+│  🔄 7. Bọc nệm      1/5 SP 20%         │
+│  ⬜ 8. QC tổng       0/5 SP 0%          │
+│  ⬜ 9. Đóng gói     0/5 SP 0%          │
+│  ⬜ 10. Giao hàng   0/5 SP 0%          │
+│                                         │
+│  (Mỗi dòng có mini progress bar)        │
 │                                         │
 │  [▶ BẮT ĐẦU KHÂU]  [⏹ KẾT THÚC]      │
 │  [⚠ BÁO LỖI]       [📸 CHỤP ẢNH]      │
